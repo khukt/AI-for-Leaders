@@ -61,7 +61,11 @@ The Act categorises AI systems by risk level:
 
 {% include interactive-eu-ai-act-risk.html %}
 
-The timetable is phased, and the dates matter. The AI Act entered into force on **August 1, 2024**. Prohibited practices and AI literacy obligations started to apply on **February 2, 2025**. Governance rules and obligations for general-purpose AI models became applicable on **August 2, 2025**. The Act becomes fully applicable on **August 2, 2026**, with some high-risk systems embedded in regulated products following a longer timetable to **August 2, 2027**.[4], [5], [42]
+The timetable is phased. The AI Act entered into force on **August 1, 2024**. Prohibited practices and AI literacy obligations began to apply on **February 2, 2025**, and governance rules and obligations for general-purpose AI models began to apply on **August 2, 2025**. The Act's general application date was **August 2, 2026**, subject to exceptions.[4], [5], [42]
+
+The Digital Omnibus on AI entered into force on **July 27, 2026**. Under amended Article 113, the main high-risk requirements in Chapter III, Sections 1–3 (except Article 6(5)), apply from **December 2, 2027** for systems classified under Article 6(2) and Annex III, and from **August 2, 2028** for systems classified under Article 6(1) and Annex I. These later dates do not postpone other duties. For example, providers of systems that generate synthetic audio, images, video, or text and were placed on the market before August 2, 2026 had until **December 2, 2026** to comply with Article 50(2)'s marking requirements, under amended Article 111(4).
+
+*Timeline checked December 3, 2026 against [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744).*
 
 ![Detailed AI Act timeline showing the main milestones from 2024 to 2031]({{ site.baseurl }}/assets/images/ai-act-timeline.svg)
 
@@ -91,7 +95,7 @@ Leaders should not read the AI Act as if it were the only relevant European rule
 
 This is why the leadership question is larger than `are we compliant with the AI Act?` The better question is `which legal pathway does this use create: governed workflow, regulated product, connected product, or high-impact decision system?`
 
-The regulatory picture is also still moving. The European Commission's AI Act FAQ notes that on **November 19, 2025** the Commission proposed, as part of the Digital Omnibus package, adjustments to the timing of some high-risk obligations.[42] That does not eliminate the need for preparation. It means leaders should watch current implementation guidance rather than freeze their strategy around one assumed timetable.
+The [enacted Digital Omnibus on AI](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R1744) changes several dates, but it does not eliminate the need for preparation. Leaders should identify the rules and deadlines that apply to each system and check current implementation guidance rather than assume that every duty starts on the same date.
 
 ## Strategy, Product Compliance, And Governance: What Changes When
 
