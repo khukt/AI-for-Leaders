@@ -5,9 +5,9 @@
     <style>
       .bg { fill: #ffffff; }
       .plot { fill: #f8f8f8; stroke: #2f2f2f; stroke-width: 2; }
-      .phase-setup { fill: rgba(173,216,230,0.24); }
-      .phase-impl { fill: rgba(144,238,144,0.22); }
-      .phase-enf { fill: rgba(255,160,122,0.22); }
+      .phase-setup { fill: #add8e6; fill-opacity: 0.24; }
+      .phase-impl { fill: #90ee90; fill-opacity: 0.22; }
+      .phase-enf { fill: #ffa07a; fill-opacity: 0.22; }
       .grid { stroke: #bdc3c7; stroke-width: 1.4; stroke-dasharray: 6 6; }
       .axis { stroke: #2f2f2f; stroke-width: 2; }
       .line { fill: none; stroke: #27ae60; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
@@ -17,7 +17,7 @@
       .axis-label { font: 600 18px Arial, sans-serif; fill: #34495e; }
       .tick { font: 400 15px Arial, sans-serif; fill: #34495e; }
       .y-tick { font: 400 18px Arial, sans-serif; fill: #2f2f2f; }
-      .anno-box { fill: rgba(255,255,255,0.92); stroke: #a9a9a9; stroke-width: 1; rx: 6; ry: 6; }
+      .anno-box { fill: #ffffff; fill-opacity: 0.92; stroke: #a9a9a9; stroke-width: 1; rx: 6; ry: 6; }
       .anno-text { font: 400 15px Arial, sans-serif; fill: #36454f; }
       .legend-dot { stroke: none; }
     </style>
@@ -26,11 +26,11 @@
   <rect width="1600" height="980" class="bg"/>
   <text x="800" y="54" text-anchor="middle" class="title">Comprehensive EU AI Act Implementation Timeline</text>
 
-  <circle cx="585" cy="86" r="9" fill="rgba(173,216,230,1)" class="legend-dot"/>
+  <circle cx="585" cy="86" r="9" fill="#add8e6" class="legend-dot"/>
   <text x="603" y="92" class="legend-label">Setup</text>
-  <circle cx="760" cy="86" r="9" fill="rgba(144,238,144,1)" class="legend-dot"/>
+  <circle cx="760" cy="86" r="9" fill="#90ee90" class="legend-dot"/>
   <text x="778" y="92" class="legend-label">Implementation</text>
-  <circle cx="1025" cy="86" r="9" fill="rgba(255,160,122,1)" class="legend-dot"/>
+  <circle cx="1025" cy="86" r="9" fill="#ffa07a" class="legend-dot"/>
   <text x="1043" y="92" class="legend-label">Enforcement</text>
 
   <rect x="80" y="120" width="1340" height="760" class="plot"/>
